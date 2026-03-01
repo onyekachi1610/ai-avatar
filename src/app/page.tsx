@@ -49,7 +49,7 @@ export default function Home() {
           src="https://agent.d-id.com/v2/index.js"
           data-mode="full"
           data-client-key="Z29vZ2xlLW9hdXRoMnwxMDAwNzMwOTA4NTUzMjcwNTA3MTE6bGdITm5VSlczRzJOSC1LQlIzQmRN"
-          data-agent-id="v2_agt_pWqWoAhg"
+          data-agent-id="v2_agt_7EmNjEiX"
           data-name="did-agent"
           data-monitor="true"
           data-target-id="did-agent-container"
