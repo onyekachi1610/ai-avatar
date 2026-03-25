@@ -1,0 +1,13 @@
+export { default as Navbar } from "./Navbar";
+export { default as Hero } from "./Hero";
+export { default as Footer } from "./Footer";
+export { default as ParticleBackground } from "./ParticleBackground";
+export { default as WhatIsSentient } from "./WhatIsSentient";
+export { default as FeaturesGrid } from "./FeaturesGrid";
+export { default as AITeam } from "./AITeam";
+export { default as UseCases } from "./UseCases";
+export { default as Pricing } from "./Pricing";
+export { default as SentientStudio } from "./SentientStudio";
+export { default as HowItWorks } from "./HowItWorks";
+export { default as WhySentient } from "./WhySentient";
+export { default as FAQ } from "./FAQ";

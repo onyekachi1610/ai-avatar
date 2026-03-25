@@ -1,25 +1,17 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Dancing_Script } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
+import ParticleBackground from "@/components/ParticleBackground";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const dancingScript = Dancing_Script({
-  variable: "--font-dancing-script",
+const outfit = Outfit({
+  variable: "--font-outfit",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Speak with Sho",
-  description: "MTN AI Avatar Virtual Experience",
+  title: "Sentient by Unotelos - AI That Speaks Africa",
+  description: "Meet your new customer experience team. AI voice agents and digital avatars that handle support, close sales, and run campaigns.",
 };
 
 export default function RootLayout({
@@ -28,11 +20,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark scroll-smooth">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${dancingScript.variable} antialiased`}
+        className={`${outfit.variable} font-sans bg-[#0a0a0b] text-white antialiased selection:bg-[#39FF14] selection:text-black min-h-screen flex flex-col`}
       >
-        {children}
+        <ParticleBackground />
+        <Navbar />
+        <main className="flex-1 relative z-10 w-full overflow-hidden">
+          {children}
+        </main>
       </body>
     </html>
   );
