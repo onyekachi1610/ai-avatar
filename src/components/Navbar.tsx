@@ -40,7 +40,7 @@ const Navbar = () => {
             className="flex items-center cursor-pointer"
           >
             <img 
-              src="/sentient.svg" 
+              src="/sentient.png" 
               alt="Sentient Logo" 
               className="h-8 md:h-10 w-auto object-contain" 
             />
