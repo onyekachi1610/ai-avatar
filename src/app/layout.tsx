@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import ParticleBackground from "@/components/ParticleBackground";
 
 const outfit = Outfit({
   variable: "--font-outfit",
@@ -10,8 +8,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Sentient by Unotelos - AI That Speaks Africa",
-  description: "Meet your new customer experience team. AI voice agents and digital avatars that handle support, close sales, and run campaigns.",
+  title: "MTN DigiFest Ghana 2026 — AI Co-Presenter",
+  description: "Emmanuel Koomson & AI Digital Twin Keynote Presentation at MTN DigiFest Ghana",
 };
 
 export default function RootLayout({
@@ -20,13 +18,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
+    <html lang="en" className="dark scroll-smooth h-full">
       <body
-        className={`${outfit.variable} font-sans bg-[#0a0a0b] text-white antialiased selection:bg-[#39FF14] selection:text-black min-h-screen flex flex-col`}
+        className={`${outfit.variable} font-sans bg-[#070709] text-white antialiased selection:bg-[#FFCC00] selection:text-black min-h-screen flex flex-col overflow-hidden`}
       >
-        <ParticleBackground />
-        <Navbar />
-        <main className="flex-1 relative z-10 w-full overflow-hidden">
+        <main className="flex-1 relative z-10 w-full h-full flex flex-col">
           {children}
         </main>
       </body>
